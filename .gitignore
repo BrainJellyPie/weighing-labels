@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.so
+code/data/
+code/third_party/
+results/
